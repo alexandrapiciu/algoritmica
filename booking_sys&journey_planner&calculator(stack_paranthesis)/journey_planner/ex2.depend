@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1713724626 source:c:\users\sara & diana\desktop\ex2\main.cpp
+	<iostream>
+	<fstream>
+	"queue.h"
+
+1713704572 c:\users\sara & diana\desktop\ex2\queue.h
+	<stdio.h>
+	<iostream>
+

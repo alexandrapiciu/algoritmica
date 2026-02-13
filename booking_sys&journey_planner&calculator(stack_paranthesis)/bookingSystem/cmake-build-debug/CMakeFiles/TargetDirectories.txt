@@ -1,0 +1,3 @@
+/Users/workeragifer/Desktop/facultatee/programare c/tema_mare/exercitiu1/cmake-build-debug/CMakeFiles/exercitiu2.dir
+/Users/workeragifer/Desktop/facultatee/programare c/tema_mare/exercitiu1/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/workeragifer/Desktop/facultatee/programare c/tema_mare/exercitiu1/cmake-build-debug/CMakeFiles/rebuild_cache.dir
